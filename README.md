@@ -70,10 +70,12 @@ it will be published in that repository with the formalization.
 
 Apache-2.0 (see `LICENSE`).
 
-## Author
+## Authors
 
 Scott Armstrong, CNRS and Laboratoire Jacques-Louis Lions, Sorbonne Université; Courant Institute School of
 Mathematics, Computing, and Data Science, New York University.
 
-This work was supported by the European Research Council (ERC) under the European Union's Horizon Europe research and
+Christopher Janjigian, Department of Mathematics, Purdue University.
+
+Scott Armstrong was supported by the European Research Council (ERC) under the European Union's Horizon Europe research and
 innovation programme, grant agreement No. 101200828.
