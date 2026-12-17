@@ -36,13 +36,21 @@ The standalone [DirectedLandscapeDOV package](contrib/DirectedLandscapeDOV/READM
 Airy sheet existence, uniqueness and coupling, Airy sheet metric composition, and directed landscape
 existence and uniqueness. Build it from `contrib/DirectedLandscapeDOV/`.
 
+The package was contributed by Chris Janjigian (Purdue University) in
+[pull request #1](https://github.com/scottnarmstrong/KPZ-directed-landscape/pull/1). Its origin and the credits
+for the code it adapts are in [its README](contrib/DirectedLandscapeDOV/README.md).
+
 ## How the code was written
 
-The Lean code was written by AI agents (OpenAI Codex GPT-6.2 Sol as prover, Anthropic Claude Opus as orchestrator and
+The Lean code in `lean/` was written by AI agents (OpenAI Codex GPT-6.2 Sol as prover, Anthropic Claude Opus as orchestrator and
 auditor) under the direction of Scott Armstrong. The libraries were first developed in FPP-fluctuations (branch
 `landscape`, commit `79349391`) and moved here by a mechanical rename, checked by reversing the renames byte for byte.
 
 ## Credit
+
+The DirectedLandscapeDOV package in `contrib/` was contributed by Chris Janjigian in
+[pull request #1](https://github.com/scottnarmstrong/KPZ-directed-landscape/pull/1); its README credits the code it
+adapts.
 
 Some statements, names and proof routes follow [cjanjigi/KPZ](https://github.com/cjanjigi/KPZ) by Chris Janjigian
 (commit `83ea996`). Each file whose code is adapted from it carries the header
