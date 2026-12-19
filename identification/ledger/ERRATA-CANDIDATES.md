@@ -12,3 +12,6 @@ an independent verifier, before it is listed as an erratum.
 | NQR-5 | NQR p.7, CLT limit | `χ₀e^{(a₁−a₂)∂²}χ₀⋯e^{(a_{k−1}−a_k)∂²}` | indices `a_{p₁}−a_{p₂}, …` | PK5 audit | candidate; not used in Lean |
 | NQR-6 | NQR (5.8) | factor `∂^{n_i − n_j}` | `∂^{n_i}` | PK4 prover (needed to assemble M2 from M2b) | candidate |
 | NQR-7 | NQR Prop 5.7 | hitting time uses non-strict `B_k ≥ X₀(k+1)` | the identity holds for `x₁ ≠ X₀(1)`; it fails at `x₁ = X₀(1)` (n = 1: LHS 0, RHS 1) | Lean counterexample `rbmG_ne_integral_hitting_at_barrier`; harmless downstream (used under ∫ dη) | candidate (proved in Lean) |
+| DZ-1 | Dauvergne–Zhang arXiv:2412.13032 (v1 and v3), Lemma 2.6(4) | `(t − s)^{−1}[(x − y)² − (x − y − (t − s)c)²]` | `[(x − y − (t − s)c)² − (x − y)²]`, as in DOV Lemma 10.2(4) | the one-point law `L = (t−s)^{1/3}TW − (x−y)²/(t−s)` forces the sign; PK6 `map_landscapeShear` (prover) and PK6 audit | candidate (confirmed by audit) |
+| DOV-1 | DOV arXiv:1812.00309v7, proof of Thm 11.1, p.63 | coupling with `E a^{sup_K |L−L_n|^{3/4}} → 1` | `|J − J_n|` | PK3 audit; Coupling.lean uses the corrected form | candidate |
+| DOV-2 | DOV v7, proof of Thm 11.1, p.63 | "metric composition law, property II" | property III (Definition 10.1); II is independent increments | PK3 audit | candidate (cosmetic) |
