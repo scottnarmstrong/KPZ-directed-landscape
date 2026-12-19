@@ -84,8 +84,7 @@ The package in `contrib/DirectedLandscapeDOV/` can also be built on its own; see
 ## How the code was written
 
 The Lean code in `lean/` and `identification/` was written by AI agents (OpenAI Codex and Anthropic Claude models),
-directed by Scott Armstrong. The libraries in `lean/` were begun in FPP-fluctuations (branch `landscape`, commit
-`79349391`) and moved here by a mechanical rename, checked by reversing the renames byte for byte; most of
+directed by Scott Armstrong. The libraries in `lean/` were begun in FPP-fluctuations (commit `79349391`) and moved here by a mechanical rename, checked by reversing the renames byte for byte; most of
 `KPZFixedPoint` and `Airy`, and the frozen definition files, were written here afterwards. The package
 in `contrib/DirectedLandscapeDOV/` was contributed by Chris Janjigian in
 [pull request #1](https://github.com/scottnarmstrong/KPZ-directed-landscape/pull/1); its README describes its origin
