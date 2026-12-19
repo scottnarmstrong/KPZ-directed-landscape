@@ -36,3 +36,6 @@ Freeze of the directed-landscape definitions. Approved by Scott Armstrong on 202
 - The statement audit found no required changes. Its watch items:
   - `mqrCdf` must be exactly MQR's formula; a source check is in progress.
   - Dauvergne–Zhang's proof uses whole-past independence, which must be derived from `increment_independent`.
+- Provenance correction (2026-12-19): the anchors' source field cited Nica–Quastel–Remenik as arXiv:2002.03888,
+  which is an unrelated paper; the correct number is arXiv:2002.02922. The DOV version cited is now v7, the text
+  that was audited. Metadata only: no frozen file or hash changed.
