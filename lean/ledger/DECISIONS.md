@@ -44,7 +44,10 @@ Freeze of the directed-landscape definitions. Approved by Scott Armstrong on 202
     (the argument for Dauvergne–Zhang Thm 1.1; the source field cites their Thm 1.3).
   - Independent seal audit: PASS WITH NOTES. Its two required record fixes are in the seal commit: two pins missing from
     EXTERNAL-PINS.json (files unchanged since the freeze), and the library's root module `KPZIdentification.lean`.
-  - PROVED is recorded only after a clean rebuild with axiom sweep and kernel replay of the three packages.
+  - PROVED (2026-12-19) at cb3fac1: clean rebuild of `identification`, `lean` and `contrib/DirectedLandscapeDOV` from
+    source, axiom sweeps, and kernel replay of all 2,381 modules. The import guard first failed in the fresh clone,
+    because it looked for the two path packages under `.lake/packages`; it passed on the same build once they were linked
+    there. The guard now finds path packages by their directory.
 - Route ruling (Scott, 2026-12-19, "adaptation"):
   - Dauvergne–Zhang Theorem 2.9 (stationary-horizon invariance) is proved by a documented Brownian adaptation of
     Busani–Seppäläinen–Sorensen 2024. It uses Brownian LPP and Dauvergne–Virág 2024's multiclass Brownian Burke

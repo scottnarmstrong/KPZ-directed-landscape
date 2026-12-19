@@ -139,7 +139,9 @@ def external_libraries(root: Path) -> dict[str, set[Path]]:
     result: dict[str, set[Path]] = {}
     pkg_dir = root / manifest.get("packagesDir", ".lake/packages")
     for pkg in packages:
-        directory = pkg_dir / pkg["name"] / (pkg.get("subDir") or "")
+        # A path package (`../lean` from `identification/`) is given by its directory.
+        directory = (root / pkg["dir"] if pkg.get("type") == "path"
+                     else pkg_dir / pkg["name"] / (pkg.get("subDir") or ""))
         lean_file, toml_file = directory / "lakefile.lean", directory / "lakefile.toml"
         if lean_file.is_file():
             libs = parse_lean_libs(lean_file.read_text(encoding="utf-8"))
