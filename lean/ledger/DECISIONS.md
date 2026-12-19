@@ -58,3 +58,13 @@ Freeze of the directed-landscape definitions. Approved by Scott Armstrong on 202
     is needed.
   - Node SH11 (tightness of the exit point for Brownian LPP with stationary data) is NOT in the literature.
     It is proved here from DOV Prop 2.7 and Thm 2.5 (memo §3.3); this is the one uncited step.
+- Route rulings (Scott, 2026-12-19):
+  - (1) Dauvergne 2024 input: the mixture form U7m. The Airy₂ increment has a bounded density against a mixture
+    of variance-2 Brownian motions with a random drift that has exponential tails. This is proved via Dau24 §3.
+    It replaces the literal Dau24 Cor 1.3. DZ Lemma 4.5 is restated pathwise (4.5′). The design is in
+    identification/ledger/DAU24-PLAN.md.
+  - (2) NQR Thm 2.1/5.1 (the finite-N Brownian LPP formula from several starting points) is derived as a
+    low-density limit of the host's proved TASEP formula. The cited Warren / Ferrari–Spohn–Weiss proofs are not
+    followed. The design is in identification/ledger/NQR-FORMULA-ROUTE.md.
+  - Both are recorded deviations of proof route; the statements consumed are mathematically justified in the
+    design files.
