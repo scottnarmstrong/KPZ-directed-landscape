@@ -211,7 +211,8 @@ end KPZIdentification.RBM.Formula
 NQR (1.2) / [GS15] for gap probabilities, fixed `N`. TASEP label `n i : Fin N` is RBM particle
 `n i + 1`; `y_κ(ℓ) = ⌊√κ X₀(ℓ)⌋ − (ℓ−1)` is strictly decreasing for ordered data (the `−ℓ` shift
 vanishes after scaling and handles ties). Proof plan T1–T4 of §2. The limit holds for every `a`
-(not just continuity points) once M2b gives continuity of the limit in `a` (squeeze `<`/`≤`).
+(not just continuity points): `RBM/TasepToRbm/Atomless.lean` proves directly that `rbmPosition` has no
+atoms, so continuity from M2b is not needed. M2b and M2 hold with no hypothesis (`RBM/GapFormula/Main.lean`).
 
 ### 3.2 M2b = `rbm_gap_eq_detOneSub_biorthogonal` (NQR Thm 5.1)
 Kernel `rbmBiorthogonalKernel`: `−∂^{−(n_j−n_i)} 1_{n_i<n_j} + ∑_{k=1}^{n_j} Ψ^{n_i}_{n_i−k} ⊗ Φ^{n_j}_{n_j−k}`;
@@ -313,5 +314,5 @@ nonnegative, so the clamp is invisible.
     beyond √κ.
   - The process-level limit is standard: Glynn–Whitt 1991; Gorin–Shkolnikov 2015; Baryshnikov 2001;
     Gravner–Tracy–Widom 2001.
-- **T1 risk.** The host's `TASEP.law` is a Poisson(Nt) count with ordered uniform labels. Obtaining independent
+- **T1 risk (resolved 2026-12-19: proved in `RBM/TasepToRbm/`, audit PASS; only the grid form is needed).** The host's `TASEP.law` is a Poisson(Nt) count with ordered uniform labels. Obtaining independent
   per-particle clocks with time order from it is a Poisson colouring theorem, not a lemma.
