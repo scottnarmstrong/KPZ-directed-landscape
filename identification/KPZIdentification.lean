@@ -147,6 +147,12 @@ public import KPZIdentification.Frozen.Defs.DovFieldLaw
 public import KPZIdentification.Frozen.Defs.DovToField
 public import KPZIdentification.Frozen.Defs.R4upToDOV
 public import KPZIdentification.Frozen.Roots.IsDLLawIffEqDovFieldLaw
+public import KPZIdentification.Geodesics.BrownianTies
+public import KPZIdentification.Geodesics.Main
+public import KPZIdentification.Geodesics.Path
+public import KPZIdentification.Geodesics.Regular
+public import KPZIdentification.Geodesics.RowTies
+public import KPZIdentification.Geodesics.ShapeBound
 public import KPZIdentification.Independence.DovSlab
 public import KPZIdentification.Independence.PointwiseLimit
 public import KPZIdentification.Independence.TouchingSlices
