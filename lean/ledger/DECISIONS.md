@@ -34,7 +34,7 @@ Freeze of the directed-landscape definitions. Approved by Scott Armstrong on 202
 - Scope rule (author): everything proved in the FPP-fluctuations PDFs is formalized there. A-K4 is literature
   (DOV, Dauvergne–Zhang Thm 1.3, Nica–Quastel–Remenik), so it is proved here without FPP's Theorem B.
 - The statement audit found no required changes. Its watch items:
-  - `mqrCdf` must be exactly MQR's formula; a source check is in progress.
+  - `mqrCdf` must be exactly MQR's formula: checked against the source, PASS (identification/ledger/MQRCDF-CHECK.md).
   - Dauvergne–Zhang's proof uses whole-past independence, which must be derived from `increment_independent`.
 - Provenance correction (2026-12-19): the anchors' source field cited Nica–Quastel–Remenik as arXiv:2002.03888,
   which is an unrelated paper; the correct number is arXiv:2002.02922. The DOV version cited is now v7, the text
