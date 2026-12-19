@@ -47,3 +47,14 @@ Freeze of the directed-landscape definitions. Approved by Scott Armstrong on 202
   - Dauvergne 2024's Airy₂–Brownian bounded-density result is in scope as a literature input.
   - The identification fact (NQR) is proved via Brownian LPP.
   - Re-scope estimate: about 140k new lines (90k–230k).
+- Deviation record for DZ Thm 2.9 (2026-12-19, under the "adaptation" ruling). The full memo is
+  identification/ledger/THM29-ADAPTATION.md.
+  - The node proved is what DZ use: invariance of a fixed k-tuple at a fixed time, Brownian marginals,
+    and the two-type pair law. DZ's uniqueness clause is never used and is not proved.
+  - Multiclass Brownian Burke is cited from Seppäläinen–Sorensen, Prob. Math. Phys. 4 (2023), Thm 7.11,
+    with Dauvergne–Virág 2024 Cor 4.15 as a cross-check.
+  - The limit step uses DOV Thm 1.3 (the Airy sheet coupling) rather than DOV Thm 1.5/11.1. For every N,
+    the scaled Brownian queue tuple equals DZ's R in law, so no convergence to the stationary horizon
+    is needed.
+  - Node SH11 (tightness of the exit point for Brownian LPP with stationary data) is NOT in the literature.
+    It is proved here from DOV Prop 2.7 and Thm 2.5 (memo §3.3); this is the one uncited step.
