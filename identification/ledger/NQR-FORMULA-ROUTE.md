@@ -298,3 +298,20 @@ nonnegative, so the clamp is invisible.
 * PK-M2b(T): T5 + admissibility (§2.1), target `rbm_gap_eq_detOneSub_biorthogonal` (with
   M2a as a named input until landed). 5–9k.
 * PK-M2d-assembly: §3.3, target `rbm_gap_eq_detOneSub_hitting` from M2b. 1.5–3k.
+
+## Audit addendum (PK4 audit, 2026-12-19)
+
+- **Defect 1 is a convention issue on a null set, not a mathematical error.**
+  - NQR take ∂^{−1}(x,y) = 1_{x>y} but use τ with `≥`, so (5.10) as printed fails only at x₁ = X₀(1) (Lean:
+    `rbmG_ne_integral_hitting_at_barrier`).
+  - ∂^{−1}δ_a is defined only almost everywhere. That point is Lebesgue-null under ψ_{n_i}(t, η−z) dη, so nothing
+    downstream depends on it.
+- **T5 risk.** The kernel-level TASEP→RBM Fredholm limit for general initial data is NOT standard. NQR decline to
+  prove it ("trace class convergence of the kernels"). This is new rigour and the main risk of the route.
+  - It needs uniform-in-κ bounds on (−∞, a].
+  - Those in turn need Poisson local-CLT bounds for differences of all orders, including the large-deviation tail
+    beyond √κ.
+  - The process-level limit is standard: Glynn–Whitt 1991; Gorin–Shkolnikov 2015; Baryshnikov 2001;
+    Gravner–Tracy–Widom 2001.
+- **T1 risk.** The host's `TASEP.law` is a Poisson(Nt) count with ordered uniform labels. Obtaining independent
+  per-particle clocks with time order from it is a Poisson colouring theorem, not a lemma.
