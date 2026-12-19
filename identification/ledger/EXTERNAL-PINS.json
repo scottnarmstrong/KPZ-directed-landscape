@@ -1468,6 +1468,14 @@
   {
    "path": "contrib/DirectedLandscapeDOV/PathLaws/LastPassage/RescaledBrownianMelon.lean",
    "sha256": "9ee2a652df93e8edb10401451b166658e54671e587acc2a99ad48856514fe006"
+  },
+  {
+   "path": "contrib/DirectedLandscapeDOV/PathLaws/BrownianBridgeGibbs/LineEnsembleExterior.lean",
+   "sha256": "971179c94667cdbf9d9f459aa21071408b57c0c7fff7f5007e350ba694f4878c"
+  },
+  {
+   "path": "contrib/DirectedLandscapeDOV/PathLaws/Brownian/Existence/OneSided.lean",
+   "sha256": "78ac4964c3e24e395fa46111df7ccca0ae71d471f35d28f539054d8d19e88bad"
   }
  ]
 }

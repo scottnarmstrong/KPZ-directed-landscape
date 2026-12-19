@@ -21,7 +21,7 @@ Dauvergne–Ortmann–Virág, carried to the field space. -/
 theorem isDLLaw_iff_eq_dovFieldLaw (P : ProbabilityMeasure C(DirectedLandscapeDomain, ℝ))
     (hP : IsDirectedLandscapeLaw P) (μ : FieldLaw) : IsDLLaw μ ↔ μ = dovFieldLaw P :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-  by sorry
+  by exact KPZIdentification.Provider.isDLLaw_iff_eq_dovFieldLaw P hP μ
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 

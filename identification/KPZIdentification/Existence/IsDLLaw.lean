@@ -81,7 +81,7 @@ theorem isDLLaw_dovFieldLaw_of_isContinuumLandscapeLaw_of_marginalFact
 
 /-- **EX (conditional on M).** If the Dauvergne–Ortmann–Virág law satisfies statement M, its
 transport to the field space is a directed-landscape law in the host's sense. Statement M is
-proved by later packets (route NQR/BLPP). -/
+proved in `Existence/Assembly/Main.lean` (route NQR/BLPP). -/
 theorem isDLLaw_dovFieldLaw_of_marginalFact
     (P : ProbabilityMeasure C(DirectedLandscapeDomain, ℝ)) (hP : IsDirectedLandscapeLaw P)
     (hM : MarginalFact P) : IsDLLaw (dovFieldLaw P) := by

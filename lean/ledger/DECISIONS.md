@@ -22,7 +22,7 @@ Freeze of the directed-landscape definitions. Approved by Scott Armstrong on 202
 - Form (iii): the DOV directed-landscape law, carried to `Field = C(R4up, ℝ)`, is the unique `IsDLLaw` law.
 - Approved as written: four declarations in the package `identification/`, library `KPZIdentification`:
   - `r4upToDOV`, `dovToField`, `dovFieldLaw` (definitions, SEALED);
-  - `isDLLaw_iff_eq_dovFieldLaw` (theorem, DRAFT_SORRY).
+  - `isDLLaw_iff_eq_dovFieldLaw` (theorem, DRAFT_SORRY at the freeze; SEALED 2026-12-19, see below).
 
   They are frozen one per file under `identification/KPZIdentification/Frozen/`. Each has one entry in
   `identification/frozen-anchors.json`. The frozen types and values equal the approved draft's.
@@ -39,6 +39,12 @@ Freeze of the directed-landscape definitions. Approved by Scott Armstrong on 202
 - Provenance correction (2026-12-19): the anchors' source field cited Nica–Quastel–Remenik as arXiv:2002.03888,
   which is an unrelated paper; the correct number is arXiv:2002.02922. The DOV version cited is now v7, the text
   that was audited. Metadata only: no frozen file or hash changed.
+- Seal (2026-12-19): `isDLLaw_iff_eq_dovFieldLaw` is SEALED with the approved statement and no added hypothesis.
+  - Existence: `Existence/Assembly/Main.lean` (NQR's formula and its kernel limit). Uniqueness: `DZ/Uniqueness/Main.lean`
+    (the argument for Dauvergne–Zhang Thm 1.1; the source field cites their Thm 1.3).
+  - Independent seal audit: PASS WITH NOTES. Its two required record fixes are in the seal commit: two pins missing from
+    EXTERNAL-PINS.json (files unchanged since the freeze), and the library's root module `KPZIdentification.lean`.
+  - PROVED is recorded only after a clean rebuild with axiom sweep and kernel replay of the three packages.
 - Route ruling (Scott, 2026-12-19, "adaptation"):
   - Dauvergne–Zhang Theorem 2.9 (stationary-horizon invariance) is proved by a documented Brownian adaptation of
     Busani–Seppäläinen–Sorensen 2024. It uses Brownian LPP and Dauvergne–Virág 2024's multiclass Brownian Burke

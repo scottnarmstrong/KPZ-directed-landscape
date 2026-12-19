@@ -26,7 +26,7 @@ namespace KPZIdentification.Existence.Assembly
 local notation "I" => StrictTimeRectangleIndex
 local notation "KP" i => brownianPhysicalRectangle (R₀ i) (a₀ i) (b₀ i) (c₀ i) (d₀ i)
 
-local instance (i : I) : CompactSpace (KP i) :=
+private local instance (i : I) : CompactSpace (KP i) :=
   isCompact_iff_compactSpace.mp (isCompact_brownianPhysicalRectangle _ _ _ _ _)
 
 /-- Fatou's lemma for events: if almost every point of `A` lies eventually in `B n`, then

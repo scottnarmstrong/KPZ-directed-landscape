@@ -14,8 +14,8 @@ field at fixed points. Nica–Quastel–Remenik start their paths at time `0` fr
 DOV's coordinates the start and end points move with `n`. Their times are grid times `k / n`, and at
 grid times DOV's readout (112) *is* the interpolated field
 (`blppLandscapeReadout_eq_jointField_of_grid`). The almost sure uniform convergence of the
-interpolated fields on compact rectangles then gives the comparison of distribution functions
-`le_measureReal_of_tendsto_readout` and `measureReal_le_of_tendsto_readout`.
+interpolated fields on compact rectangles then gives the comparison of distribution functions in
+`CdfCompare.lean` (`le_measureReal_of_tendsto_readout`, `measureReal_le_of_tendsto_readout`).
 -/
 
 public section
@@ -29,7 +29,7 @@ namespace KPZIdentification.Existence.Assembly
 local notation "I" => StrictTimeRectangleIndex
 local notation "KP" i => brownianPhysicalRectangle (R₀ i) (a₀ i) (b₀ i) (c₀ i) (d₀ i)
 
-local instance (i : I) : CompactSpace (KP i) :=
+private local instance (i : I) : CompactSpace (KP i) :=
   isCompact_iff_compactSpace.mp (isCompact_brownianPhysicalRectangle _ _ _ _ _)
 
 private theorem readout_scale_congr {Ω : Type*} (W : ℤ → Ω → C(ℝ, ℝ))
