@@ -39,3 +39,11 @@ Freeze of the directed-landscape definitions. Approved by Scott Armstrong on 202
 - Provenance correction (2026-12-19): the anchors' source field cited Nica–Quastel–Remenik as arXiv:2002.03888,
   which is an unrelated paper; the correct number is arXiv:2002.02922. The DOV version cited is now v7, the text
   that was audited. Metadata only: no frozen file or hash changed.
+- Route ruling (Scott, 2026-12-19, "adaptation"):
+  - Dauvergne–Zhang Theorem 2.9 (stationary-horizon invariance) is proved by a documented Brownian adaptation of
+    Busani–Seppäläinen–Sorensen 2024. It uses Brownian LPP and Dauvergne–Virág 2024's multiclass Brownian Burke
+    property in place of exponential LPP.
+  - The adaptation is recorded as a deviation, with each step matched to its source in BSS24.
+  - Dauvergne 2024's Airy₂–Brownian bounded-density result is in scope as a literature input.
+  - The identification fact (NQR) is proved via Brownian LPP.
+  - Re-scope estimate: about 140k new lines (90k–230k).
