@@ -17,3 +17,22 @@ Freeze of the directed-landscape definitions. Approved by Scott Armstrong on 202
   `KPZDirectedLandscape.Defs.FredholmLemmas` and `KPZDirectedLandscape.Defs.DirectedLawLemmas`.
 - The full approval record, with the author's other rulings on the landscape formalization, is kept with the
   FPP-fluctuations campaign; this entry is a deliberate summary of it.
+
+## D-K4 (Scott Armstrong, 2026-12-19, in session): A-K4, identification with the Dauvergne–Ortmann–Virág landscape
+- Form (iii): the DOV directed-landscape law, carried to `Field = C(R4up, ℝ)`, is the unique `IsDLLaw` law.
+- Approved as written: four declarations in the package `identification/`, library `KPZIdentification`:
+  - `r4upToDOV`, `dovToField`, `dovFieldLaw` (definitions, SEALED);
+  - `isDLLaw_iff_eq_dovFieldLaw` (theorem, DRAFT_SORRY).
+
+  They are frozen one per file under `identification/KPZIdentification/Frozen/`. Each has one entry in
+  `identification/frozen-anchors.json`. The frozen types and values equal the approved draft's.
+- The package requires `../lean` (KPZDirectedLandscape) and `../contrib/DirectedLandscapeDOV` (PathLaws).
+- The statement unfolds to `PathLaws.DL.Draft.IsDirectedLandscapeLaw`, which was audited FAITHFUL to DOV Definition 1.4.
+  `directedLandscape_exists_unique` uses only the standard axioms (checked 2026-12-19).
+- The meaning-carrying files outside the package are pinned by SHA-256 in `identification/ledger/EXTERNAL-PINS.json`.
+  Editing any of them changes what A-K4 says.
+- Scope rule (author): everything proved in the FPP-fluctuations PDFs is formalized there. A-K4 is literature
+  (DOV, Dauvergne–Zhang Thm 1.3, Nica–Quastel–Remenik), so it is proved here without FPP's Theorem B.
+- The statement audit found no required changes. Its watch items:
+  - `mqrCdf` must be exactly MQR's formula; a source check is in progress.
+  - Dauvergne–Zhang's proof uses whole-past independence, which must be derived from `increment_independent`.

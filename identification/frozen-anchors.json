@@ -1,0 +1,162 @@
+{
+ "schema_version": 1,
+ "manifest_state": "AUTHOR_APPROVED",
+ "seal_limits": {
+  "max_body_lines": 3,
+  "max_body_bytes": 240
+ },
+ "anchors": [
+  {
+   "id": "def_ident_r4upToDOV_v1",
+   "kind": "definition",
+   "author_approval": {
+    "approved_by": "Scott Armstrong",
+    "approved_at": "2026-12-19",
+    "approval_ref": "lean/ledger/DECISIONS.md#D-K4",
+    "approval_version": "1"
+   },
+   "source": {
+    "revision": "DOV arXiv:1812.00309v4 Def 1.4, Thm 1.3; Dauvergne-Zhang arXiv:2412.13032 Thm 1.3; Nica-Quastel-Remenik arXiv:2002.03888 Cor 4.2; landscape.tex sha256:6fddd2efcf0a2d4c727938a1daa426357fb8b99ec6182eb9c5dface90cfb9e74",
+    "range": "A-K4 form (iii)"
+   },
+   "contract": {
+    "id": "kpz.ident.r4upToDOV",
+    "version": "1"
+   },
+   "path": "KPZIdentification/Frozen/Defs/R4upToDOV.lean",
+   "export": "KPZIdentification.r4upToDOV",
+   "split_policy": {
+    "source_group": "kpz.ident.r4upToDOV",
+    "mode": "NOT_SPLIT",
+    "ruling_ref": "lean/ledger/DECISIONS.md#D-K4"
+   },
+   "abi_sha256": "342f1b397d4b6c45d070073993f38189727e4467c59f41dc675f5a7677127885",
+   "definition_closure": [],
+   "state": "SEALED",
+   "full_file_sha256": "5eab1b6116038428b1f5bcd28fb85aefd9acff52687c01098d9e97090630a062"
+  },
+  {
+   "id": "def_ident_dovToField_v1",
+   "kind": "definition",
+   "author_approval": {
+    "approved_by": "Scott Armstrong",
+    "approved_at": "2026-12-19",
+    "approval_ref": "lean/ledger/DECISIONS.md#D-K4",
+    "approval_version": "1"
+   },
+   "source": {
+    "revision": "DOV arXiv:1812.00309v4 Def 1.4, Thm 1.3; Dauvergne-Zhang arXiv:2412.13032 Thm 1.3; Nica-Quastel-Remenik arXiv:2002.03888 Cor 4.2; landscape.tex sha256:6fddd2efcf0a2d4c727938a1daa426357fb8b99ec6182eb9c5dface90cfb9e74",
+    "range": "A-K4 form (iii)"
+   },
+   "contract": {
+    "id": "kpz.ident.dovToField",
+    "version": "1"
+   },
+   "path": "KPZIdentification/Frozen/Defs/DovToField.lean",
+   "export": "KPZIdentification.dovToField",
+   "split_policy": {
+    "source_group": "kpz.ident.dovToField",
+    "mode": "NOT_SPLIT",
+    "ruling_ref": "lean/ledger/DECISIONS.md#D-K4"
+   },
+   "abi_sha256": "e9271c9a12500845f791b62a08d87fec9c67297ba86cef8f0429edcc8f648bd0",
+   "definition_closure": [
+    {
+     "path": "KPZIdentification/Frozen/Defs/R4upToDOV.lean",
+     "sha256": "5eab1b6116038428b1f5bcd28fb85aefd9acff52687c01098d9e97090630a062"
+    }
+   ],
+   "state": "SEALED",
+   "full_file_sha256": "946e6b273eb2a1b1ce0bb77344fb39604c75a40865944b69e1664a203eb5610a"
+  },
+  {
+   "id": "def_ident_dovFieldLaw_v1",
+   "kind": "definition",
+   "author_approval": {
+    "approved_by": "Scott Armstrong",
+    "approved_at": "2026-12-19",
+    "approval_ref": "lean/ledger/DECISIONS.md#D-K4",
+    "approval_version": "1"
+   },
+   "source": {
+    "revision": "DOV arXiv:1812.00309v4 Def 1.4, Thm 1.3; Dauvergne-Zhang arXiv:2412.13032 Thm 1.3; Nica-Quastel-Remenik arXiv:2002.03888 Cor 4.2; landscape.tex sha256:6fddd2efcf0a2d4c727938a1daa426357fb8b99ec6182eb9c5dface90cfb9e74",
+    "range": "A-K4 form (iii)"
+   },
+   "contract": {
+    "id": "kpz.ident.dovFieldLaw",
+    "version": "1"
+   },
+   "path": "KPZIdentification/Frozen/Defs/DovFieldLaw.lean",
+   "export": "KPZIdentification.dovFieldLaw",
+   "split_policy": {
+    "source_group": "kpz.ident.dovFieldLaw",
+    "mode": "NOT_SPLIT",
+    "ruling_ref": "lean/ledger/DECISIONS.md#D-K4"
+   },
+   "abi_sha256": "428fe297edcbe842b4c9a388f038a641b144ff032254a95fe92a45f192904cd2",
+   "definition_closure": [
+    {
+     "path": "KPZIdentification/Frozen/Defs/R4upToDOV.lean",
+     "sha256": "5eab1b6116038428b1f5bcd28fb85aefd9acff52687c01098d9e97090630a062"
+    },
+    {
+     "path": "KPZIdentification/Frozen/Defs/DovToField.lean",
+     "sha256": "946e6b273eb2a1b1ce0bb77344fb39604c75a40865944b69e1664a203eb5610a"
+    }
+   ],
+   "state": "SEALED",
+   "full_file_sha256": "01cc86c727164bdecaca50353af848e242a4a0db0464f75e75f383c2ca6d4932"
+  },
+  {
+   "id": "thm_ident_A-K4_v1",
+   "kind": "theorem",
+   "author_approval": {
+    "approved_by": "Scott Armstrong",
+    "approved_at": "2026-12-19",
+    "approval_ref": "lean/ledger/DECISIONS.md#D-K4",
+    "approval_version": "1"
+   },
+   "source": {
+    "revision": "DOV arXiv:1812.00309v4 Def 1.4, Thm 1.3; Dauvergne-Zhang arXiv:2412.13032 Thm 1.3; Nica-Quastel-Remenik arXiv:2002.03888 Cor 4.2; landscape.tex sha256:6fddd2efcf0a2d4c727938a1daa426357fb8b99ec6182eb9c5dface90cfb9e74",
+    "range": "A-K4 form (iii)"
+   },
+   "contract": {
+    "id": "kpz.ident.A-K4",
+    "version": "1"
+   },
+   "path": "KPZIdentification/Frozen/Roots/IsDLLawIffEqDovFieldLaw.lean",
+   "export": "KPZIdentification.isDLLaw_iff_eq_dovFieldLaw",
+   "split_policy": {
+    "source_group": "kpz.ident.A-K4",
+    "mode": "NOT_SPLIT",
+    "ruling_ref": "lean/ledger/DECISIONS.md#D-K4"
+   },
+   "implementation": {
+    "module": "KPZIdentification.Provider.IsDLLawIffEqDovFieldLaw",
+    "export": "KPZIdentification.Provider.isDLLaw_iff_eq_dovFieldLaw"
+   },
+   "abi_sha256": "3b0cf84339479a150f707057779098a85063f91f8657c217ed2579c9e72df8fa",
+   "definition_closure": [
+    {
+     "path": "KPZIdentification/Frozen/Defs/R4upToDOV.lean",
+     "sha256": "5eab1b6116038428b1f5bcd28fb85aefd9acff52687c01098d9e97090630a062"
+    },
+    {
+     "path": "KPZIdentification/Frozen/Defs/DovToField.lean",
+     "sha256": "946e6b273eb2a1b1ce0bb77344fb39604c75a40865944b69e1664a203eb5610a"
+    },
+    {
+     "path": "KPZIdentification/Frozen/Defs/DovFieldLaw.lean",
+     "sha256": "01cc86c727164bdecaca50353af848e242a4a0db0464f75e75f383c2ca6d4932"
+    }
+   ],
+   "state": "DRAFT_SORRY",
+   "prefix_sha256": "fe43175adc5ad4d21b377f841655eb821db333892adf0637d567ee9eaf5ac84c",
+   "suffix_sha256": "674164be55c8af097be2ac85905e624761ca01bbb1d8764afb44f35d880878c9",
+   "draft_allowlist": {
+    "frozen_paths": [],
+    "audit_paths": []
+   }
+  }
+ ]
+}
