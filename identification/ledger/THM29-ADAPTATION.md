@@ -142,6 +142,7 @@ which also needs the SH path-space construction ([Bus21], [SS23b]). DZ never nee
 
 Notation for the Brownian side:
 
+- **Lean variant of B2/B3/SH8.** The code rescales the rows to variance 2 and drift −2s² instead of rescaling R to variance 1 (`StationaryHorizon/Limit/PrelimitLaw.lean`); the two are equivalent.
 - **BLPP environment.** The package's rows `w.2 n i` (N = n+1 rows) are i.i.d. standard (variance 1) two-sided BMs.
   `lastPassage f ⟨(s,t),_⟩` is the LPP from row N at time s to row 1 at time t.
 - **Package coupling identity (DOV Thm 1.3).** For physical start P_N(x) = 2xN^{−1/3} and end

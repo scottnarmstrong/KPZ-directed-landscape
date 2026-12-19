@@ -306,7 +306,7 @@ nonnegative, so the clamp is invisible.
     `rbmG_ne_integral_hitting_at_barrier`).
   - ∂^{−1}δ_a is defined only almost everywhere. That point is Lebesgue-null under ψ_{n_i}(t, η−z) dη, so nothing
     downstream depends on it.
-- **T5 risk.** The kernel-level TASEP→RBM Fredholm limit for general initial data is NOT standard. NQR decline to
+- **T5 risk (resolved 2026-12-19: proved in `RBM/UniformBound/`, audit pending).** The kernel-level TASEP→RBM Fredholm limit for general initial data is NOT standard. NQR decline to
   prove it ("trace class convergence of the kernels"). This is new rigour and the main risk of the route.
   - It needs uniform-in-κ bounds on (−∞, a].
   - Those in turn need Poisson local-CLT bounds for differences of all orders, including the large-deviation tail
